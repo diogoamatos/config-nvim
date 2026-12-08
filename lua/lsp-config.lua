@@ -86,6 +86,8 @@ require("mason-lspconfig").setup({})
 require("mason-tool-installer").setup({ ensure_installed = ensure_installed })
 
 for name, server in pairs(servers) do
-	vim.lsp.config(name, server)
+	vim.lsp.config(name, server, {
+		capabilities = require("nvim-file-operations.config").default_capabilities(),
+	})
 	vim.lsp.enable(name)
 end

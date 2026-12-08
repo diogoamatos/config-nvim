@@ -80,6 +80,7 @@ do
 	require("plugins.neo-tree")
 	require("plugins.gitsigns")
 	require("plugins.noice")
+    require("plugins.file-operations")
 
 	vim.pack.add({ gh("windwp/nvim-autopairs") })
 	require("nvim-autopairs").setup({})
